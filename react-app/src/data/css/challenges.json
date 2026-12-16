@@ -1,0 +1,1438 @@
+{
+ "kind": "css",
+ "items": {
+  "intro": {
+   "steps": [
+    "Make the <code>&lt;h1&gt;</code> blue",
+    "Make the <code>&lt;p&gt;</code> text <code>18px</code> big"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "solution": "<style>\n  h1 { color: blue; }\n  p { font-size: 18px; }\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "checks": [
+    {
+     "msg": "h1 is blue",
+     "sel": "h1",
+     "prop": "color",
+     "value": "blue"
+    },
+    {
+     "msg": "p font-size is 18px",
+     "sel": "p",
+     "prop": "fontSize",
+     "value": "18px"
+    }
+   ]
+  },
+  "syntax": {
+   "steps": [
+    "Write one rule for <code>h1</code>: <code>color</code> <code>green</code> and <code>text-align</code> <code>center</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "solution": "<style>\n  h1 { color: green; text-align: center; }\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "checks": [
+    {
+     "msg": "h1 is green",
+     "sel": "h1",
+     "prop": "color",
+     "value": "green"
+    },
+    {
+     "msg": "h1 is centered",
+     "sel": "h1",
+     "prop": "textAlign",
+     "value": "center"
+    }
+   ]
+  },
+  "selectors": {
+   "steps": [
+    "Give every element with the class <code>note</code> a <code>yellow</code> background",
+    "Make the element with id <code>main</code> bold"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<p class=\"note\">Note one</p>\n<p class=\"note\">Note two</p>\n<p id=\"main\">Main</p>",
+   "solution": "<style>\n  .note { background-color: yellow; }\n  #main { font-weight: bold; }\n</style>\n<p class=\"note\">Note one</p>\n<p class=\"note\">Note two</p>\n<p id=\"main\">Main</p>",
+   "checks": [
+    {
+     "msg": "All .note have a yellow background",
+     "sel": ".note",
+     "prop": "backgroundColor",
+     "value": "yellow"
+    },
+    {
+     "msg": "#main is bold",
+     "sel": "#main",
+     "prop": "fontWeight",
+     "value": "bold"
+    }
+   ]
+  },
+  "how-to-add": {
+   "steps": [
+    "Add a rule in the <code>&lt;style&gt;</code> block that makes <code>p</code> <code>red</code>",
+    "Make the heading blue with an inline style attribute"
+   ],
+   "starter": "<style>\n  /* rule for p here */\n</style>\n<h1>Title</h1>\n<p>Text</p>",
+   "solution": "<style>\n  p { color: red; }\n</style>\n<h1 style=\"color: blue;\">Title</h1>\n<p>Text</p>",
+   "checks": [
+    {
+     "msg": "p is red",
+     "sel": "p",
+     "prop": "color",
+     "value": "red"
+    },
+    {
+     "msg": "h1 is blue",
+     "sel": "h1",
+     "prop": "color",
+     "value": "blue"
+    }
+   ]
+  },
+  "comments": {
+   "steps": [
+    "Make <code>h1</code> <code>purple</code>",
+    "Add a CSS comment /* ... */ somewhere in your style block"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "solution": "<style>\n  /* heading colour */\n  h1 { color: purple; }\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "checks": [
+    {
+     "msg": "h1 is purple",
+     "sel": "h1",
+     "prop": "color",
+     "value": "purple"
+    }
+   ]
+  },
+  "colors": {
+   "steps": [
+    "Give the <code>&lt;h1&gt;</code> the colour <code>rgb(255, 0, 0)</code>",
+    "Give the <code>&lt;p&gt;</code> the hex colour <code>#008000</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "solution": "<style>\n  h1 { color: rgb(255, 0, 0); }\n  p { color: #008000; }\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "checks": [
+    {
+     "msg": "h1 is rgb(255,0,0)",
+     "sel": "h1",
+     "prop": "color",
+     "value": "rgb(255, 0, 0)"
+    },
+    {
+     "msg": "p is #008000",
+     "sel": "p",
+     "prop": "color",
+     "value": "#008000"
+    }
+   ]
+  },
+  "units": {
+   "steps": [
+    "Make the <code>&lt;p&gt;</code> text <code>1.5em</code>",
+    "Give the <code>&lt;h1&gt;</code> a width of <code>50%</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "solution": "<style>\n  p { font-size: 1.5em; }\n  h1 { width: 50%; }\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "checks": [
+    {
+     "msg": "p font-size 1.5em",
+     "sel": "p",
+     "prop": "fontSize",
+     "value": "1.5em"
+    },
+    {
+     "msg": "h1 width 50%",
+     "sel": "h1",
+     "prop": "width",
+     "value": "50%"
+    }
+   ]
+  },
+  "backgrounds": {
+   "steps": [
+    "Give the <code>body</code> a <code>lightyellow</code> background",
+    "Give the <code>&lt;h1&gt;</code> a <code>navy</code> background and <code>white</code> text"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "solution": "<style>\n  body { background-color: lightyellow; }\n  h1 { background-color: navy; color: white; }\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "checks": [
+    {
+     "msg": "body is lightyellow",
+     "sel": "body",
+     "prop": "backgroundColor",
+     "value": "lightyellow"
+    },
+    {
+     "msg": "h1 background navy",
+     "sel": "h1",
+     "prop": "backgroundColor",
+     "value": "navy"
+    },
+    {
+     "msg": "h1 text white",
+     "sel": "h1",
+     "prop": "color",
+     "value": "white"
+    }
+   ]
+  },
+  "borders": {
+   "steps": [
+    "Give the <code>&lt;p&gt;</code> a <code>2px solid red</code> border"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "solution": "<style>\n  p { border: 2px solid red; }\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "checks": [
+    {
+     "msg": "2px width",
+     "sel": "p",
+     "prop": "borderTopWidth",
+     "value": "2px"
+    },
+    {
+     "msg": "solid style",
+     "sel": "p",
+     "prop": "borderTopStyle",
+     "value": "solid"
+    },
+    {
+     "msg": "red colour",
+     "sel": "p",
+     "prop": "borderTopColor",
+     "value": "red"
+    }
+   ]
+  },
+  "rounded-corners": {
+   "steps": [
+    "Give the <code>.box</code> a <code>12px</code> border-radius",
+    "Make the <code>.pill</code> fully round ends with <code>border-radius: 999px</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\">Box</div>\n<span class=\"pill\">Pill</span>",
+   "solution": "<style>\n  .box { border-radius: 12px; }\n  .pill { display: inline-block; padding: 4px 12px; border-radius: 999px; }\n</style>\n<div class=\"box\">Box</div>\n<span class=\"pill\">Pill</span>",
+   "checks": [
+    {
+     "msg": "box radius 12px",
+     "sel": ".box",
+     "prop": "borderTopLeftRadius",
+     "value": "12px"
+    },
+    {
+     "msg": "pill very round",
+     "sel": ".pill",
+     "prop": "borderTopLeftRadius",
+     "value": "999px"
+    }
+   ]
+  },
+  "margins": {
+   "steps": [
+    "Give the <code>&lt;p&gt;</code> a margin of <code>20px</code> on all sides"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "solution": "<style>\n  p { margin: 20px; }\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "checks": [
+    {
+     "msg": "margin-top 20px",
+     "sel": "p",
+     "prop": "marginTop",
+     "value": "20px"
+    },
+    {
+     "msg": "margin-left 20px",
+     "sel": "p",
+     "prop": "marginLeft",
+     "value": "20px"
+    }
+   ]
+  },
+  "padding": {
+   "steps": [
+    "Give the <code>.box</code> <code>16px</code> of padding"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\">Box</div>",
+   "solution": "<style>\n  .box { padding: 16px; }\n</style>\n<div class=\"box\">Box</div>",
+   "checks": [
+    {
+     "msg": "padding 16px",
+     "sel": ".box",
+     "prop": "paddingTop",
+     "value": "16px"
+    },
+    {
+     "msg": "padding-left 16px",
+     "sel": ".box",
+     "prop": "paddingLeft",
+     "value": "16px"
+    }
+   ]
+  },
+  "height-width": {
+   "steps": [
+    "Make the <code>.box</code> <code>300px</code> wide and <code>100px</code> high"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\">Box</div>",
+   "solution": "<style>\n  .box { width: 300px; height: 100px; }\n</style>\n<div class=\"box\">Box</div>",
+   "checks": [
+    {
+     "msg": "width 300px",
+     "sel": ".box",
+     "prop": "width",
+     "value": "300px"
+    },
+    {
+     "msg": "height 100px",
+     "sel": ".box",
+     "prop": "height",
+     "value": "100px"
+    }
+   ]
+  },
+  "box-model": {
+   "steps": [
+    "Give <code>.box</code> width <code>200px</code>, padding <code>10px</code> and a <code>5px solid black</code> border"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\">Box</div>",
+   "solution": "<style>\n  .box { width: 200px; padding: 10px; border: 5px solid black; }\n</style>\n<div class=\"box\">Box</div>",
+   "checks": [
+    {
+     "msg": "width 200px",
+     "sel": ".box",
+     "prop": "width",
+     "value": "200px"
+    },
+    {
+     "msg": "padding 10px",
+     "sel": ".box",
+     "prop": "paddingTop",
+     "value": "10px"
+    },
+    {
+     "msg": "border 5px",
+     "sel": ".box",
+     "prop": "borderTopWidth",
+     "value": "5px"
+    }
+   ]
+  },
+  "box-sizing": {
+   "steps": [
+    "Make <code>.box</code> <code>200px</code> wide with <code>padding: 20px</code>",
+    "Use <code>box-sizing: border-box</code> so the box stays <code>200px</code> in total"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\">Box</div>",
+   "solution": "<style>\n  .box { width: 200px; padding: 20px; box-sizing: border-box; }\n</style>\n<div class=\"box\">Box</div>",
+   "checks": [
+    {
+     "msg": "border-box",
+     "sel": ".box",
+     "prop": "boxSizing",
+     "value": "border-box"
+    },
+    {
+     "msg": "width 200px",
+     "sel": ".box",
+     "prop": "width",
+     "value": "200px"
+    },
+    {
+     "msg": "padding 20px",
+     "sel": ".box",
+     "prop": "paddingTop",
+     "value": "20px"
+    }
+   ]
+  },
+  "outline": {
+   "steps": [
+    "Give the <code>&lt;p&gt;</code> a <code>3px dashed blue</code> outline"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "solution": "<style>\n  p { outline: 3px dashed blue; }\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "checks": [
+    {
+     "msg": "outline width 3px",
+     "sel": "p",
+     "prop": "outlineWidth",
+     "value": "3px"
+    },
+    {
+     "msg": "dashed",
+     "sel": "p",
+     "prop": "outlineStyle",
+     "value": "dashed"
+    },
+    {
+     "msg": "blue",
+     "sel": "p",
+     "prop": "outlineColor",
+     "value": "blue"
+    }
+   ]
+  },
+  "text": {
+   "steps": [
+    "Center the <code>&lt;h1&gt;</code>",
+    "Make the <code>&lt;p&gt;</code> text uppercase and underlined"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "solution": "<style>\n  h1 { text-align: center; }\n  p { text-transform: uppercase; text-decoration: underline; }\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "checks": [
+    {
+     "msg": "h1 centered",
+     "sel": "h1",
+     "prop": "textAlign",
+     "value": "center"
+    },
+    {
+     "msg": "p uppercase",
+     "sel": "p",
+     "prop": "textTransform",
+     "value": "uppercase"
+    },
+    {
+     "msg": "p underline",
+     "sel": "p",
+     "prop": "textDecorationLine",
+     "value": "underline"
+    }
+   ]
+  },
+  "text-effects": {
+   "steps": [
+    "Give the <code>&lt;h1&gt;</code> a <code>letter-spacing</code> of <code>3px</code>",
+    "Make the <code>&lt;p&gt;</code> text-overflow ellipsis on one line: <code>white-space: nowrap</code>, <code>overflow: hidden</code>, <code>text-overflow: ellipsis</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p style=\"width:120px\">A very long sentence that will not fit</p>",
+   "solution": "<style>\n  h1 { letter-spacing: 3px; }\n  p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }\n</style>\n<h1>Title</h1>\n<p style=\"width:120px\">A very long sentence that will not fit</p>",
+   "checks": [
+    {
+     "msg": "letter-spacing 3px",
+     "sel": "h1",
+     "prop": "letterSpacing",
+     "value": "3px"
+    },
+    {
+     "msg": "nowrap",
+     "sel": "p",
+     "prop": "whiteSpace",
+     "value": "nowrap"
+    },
+    {
+     "msg": "ellipsis",
+     "sel": "p",
+     "prop": "textOverflow",
+     "value": "ellipsis"
+    }
+   ]
+  },
+  "fonts": {
+   "steps": [
+    "Use the font family <code>Georgia, serif</code> for the <code>&lt;p&gt;</code>",
+    "Make the <code>&lt;h1&gt;</code> <code>bold</code> and <code>32px</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "solution": "<style>\n  p { font-family: Georgia, serif; }\n  h1 { font-weight: bold; font-size: 32px; }\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "checks": [
+    {
+     "msg": "p uses Georgia",
+     "sel": "p",
+     "prop": "fontFamily",
+     "value": "Georgia, serif"
+    },
+    {
+     "msg": "h1 bold",
+     "sel": "h1",
+     "prop": "fontWeight",
+     "value": "700"
+    },
+    {
+     "msg": "h1 32px",
+     "sel": "h1",
+     "prop": "fontSize",
+     "value": "32px"
+    }
+   ]
+  },
+  "links": {
+   "steps": [
+    "Make links <code>red</code> with no underline",
+    "On hover make them <code>blue</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<a href=\"#\">A link</a>",
+   "solution": "<style>\n  a { color: red; text-decoration: none; }\n  a:hover { color: blue; }\n</style>\n<a href=\"#\">A link</a>",
+   "checks": [
+    {
+     "msg": "link is red",
+     "sel": "a",
+     "prop": "color",
+     "value": "red"
+    },
+    {
+     "msg": "no underline",
+     "sel": "a",
+     "prop": "textDecorationLine",
+     "value": "none"
+    }
+   ]
+  },
+  "lists": {
+   "steps": [
+    "Remove the bullets from the <code>&lt;ul&gt;</code>",
+    "Make the <code>&lt;ol&gt;</code> use roman numerals (<code>lower-roman</code>)"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<ul><li>One</li><li>Two</li></ul>\n<ol><li>A</li><li>B</li></ol>",
+   "solution": "<style>\n  ul { list-style-type: none; }\n  ol { list-style-type: lower-roman; }\n</style>\n<ul><li>One</li><li>Two</li></ul>\n<ol><li>A</li><li>B</li></ol>",
+   "checks": [
+    {
+     "msg": "ul has no bullets",
+     "sel": "ul",
+     "prop": "listStyleType",
+     "value": "none"
+    },
+    {
+     "msg": "ol lower-roman",
+     "sel": "ol",
+     "prop": "listStyleType",
+     "value": "lower-roman"
+    }
+   ]
+  },
+  "tables": {
+   "steps": [
+    "Collapse the table borders and give every <code>&lt;td&gt;</code> a <code>1px solid black</code> border",
+    "Add <code>8px</code> padding to the cells"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<table><tr><td>A</td><td>B</td></tr></table>",
+   "solution": "<style>\n  table { border-collapse: collapse; }\n  td { border: 1px solid black; padding: 8px; }\n</style>\n<table><tr><td>A</td><td>B</td></tr></table>",
+   "checks": [
+    {
+     "msg": "border-collapse",
+     "sel": "table",
+     "prop": "borderCollapse",
+     "value": "collapse"
+    },
+    {
+     "msg": "td border",
+     "sel": "td",
+     "prop": "borderTopWidth",
+     "value": "1px"
+    },
+    {
+     "msg": "td padding",
+     "sel": "td",
+     "prop": "paddingTop",
+     "value": "8px"
+    }
+   ]
+  },
+  "display": {
+   "steps": [
+    "Hide the element with class <code>hidden</code> using <code>display: none</code>",
+    "Make the <code>&lt;span&gt;</code> a block element"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<p class=\"hidden\">Hide me</p>\n<span>Span</span>",
+   "solution": "<style>\n  .hidden { display: none; }\n  span { display: block; }\n</style>\n<p class=\"hidden\">Hide me</p>\n<span>Span</span>",
+   "checks": [
+    {
+     "msg": "hidden is display none",
+     "sel": ".hidden",
+     "prop": "display",
+     "value": "none"
+    },
+    {
+     "msg": "span is block",
+     "sel": "span",
+     "prop": "display",
+     "value": "block"
+    }
+   ]
+  },
+  "max-width": {
+   "steps": [
+    "Give <code>.box</code> a <code>width: 100%</code> but a <code>max-width</code> of <code>400px</code>",
+    "Center it with <code>margin: 0 auto</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\">Box</div>",
+   "solution": "<style>\n  .box { width: 100%; max-width: 400px; margin: 0 auto; }\n</style>\n<div class=\"box\">Box</div>",
+   "checks": [
+    {
+     "msg": "max-width 400px",
+     "sel": ".box",
+     "prop": "maxWidth",
+     "value": "400px"
+    },
+    {
+     "msg": "Centered with auto side margins",
+     "sel": ".box",
+     "prop": "maxWidth",
+     "value": "400px"
+    }
+   ]
+  },
+  "position": {
+   "steps": [
+    "Make <code>.badge</code> <code>position: absolute</code> at <code>top: 0</code> and <code>right: 0</code>",
+    "Make its container <code>.card</code> <code>position: relative</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"card\">Card <span class=\"badge\">New</span></div>",
+   "solution": "<style>\n  .card { position: relative; }\n  .badge { position: absolute; top: 0; right: 0; }\n</style>\n<div class=\"card\">Card <span class=\"badge\">New</span></div>",
+   "checks": [
+    {
+     "msg": "card relative",
+     "sel": ".card",
+     "prop": "position",
+     "value": "relative"
+    },
+    {
+     "msg": "badge absolute",
+     "sel": ".badge",
+     "prop": "position",
+     "value": "absolute"
+    },
+    {
+     "msg": "top 0",
+     "sel": ".badge",
+     "prop": "top",
+     "value": "0px"
+    },
+    {
+     "msg": "right 0",
+     "sel": ".badge",
+     "prop": "right",
+     "value": "0px"
+    }
+   ]
+  },
+  "z-index": {
+   "steps": [
+    "Make <code>.a</code> and <code>.b</code> <code>position: absolute</code>",
+    "Give <code>.a</code> a <code>z-index</code> of <code>2</code> and <code>.b</code> <code>1</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"a\">A</div>\n<div class=\"b\">B</div>",
+   "solution": "<style>\n  .a { position: absolute; z-index: 2; }\n  .b { position: absolute; z-index: 1; }\n</style>\n<div class=\"a\">A</div>\n<div class=\"b\">B</div>",
+   "checks": [
+    {
+     "msg": ".a z-index 2",
+     "sel": ".a",
+     "prop": "zIndex",
+     "value": "2"
+    },
+    {
+     "msg": ".b z-index 1",
+     "sel": ".b",
+     "prop": "zIndex",
+     "value": "1"
+    }
+   ]
+  },
+  "overflow": {
+   "steps": [
+    "Give <code>.box</code> a fixed <code>height</code> of <code>60px</code> and <code>overflow: auto</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\">Line<br>Line<br>Line<br>Line<br>Line<br>Line</div>",
+   "solution": "<style>\n  .box { height: 60px; overflow: auto; }\n</style>\n<div class=\"box\">Line<br>Line<br>Line<br>Line<br>Line<br>Line</div>",
+   "checks": [
+    {
+     "msg": "overflow auto",
+     "sel": ".box",
+     "prop": "overflowY",
+     "value": "auto"
+    },
+    {
+     "msg": "height 60px",
+     "sel": ".box",
+     "prop": "height",
+     "value": "60px"
+    }
+   ]
+  },
+  "float": {
+   "steps": [
+    "Float the <code>&lt;img&gt;</code> placeholder <code>.pic</code> to the <code>left</code>",
+    "Give it a <code>10px</code> right margin"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"pic\">IMG</div>\n<p>Text wraps around the floated box.</p>",
+   "solution": "<style>\n  .pic { float: left; margin-right: 10px; }\n</style>\n<div class=\"pic\">IMG</div>\n<p>Text wraps around the floated box.</p>",
+   "checks": [
+    {
+     "msg": "float left",
+     "sel": ".pic",
+     "prop": "float",
+     "value": "left"
+    },
+    {
+     "msg": "margin-right 10px",
+     "sel": ".pic",
+     "prop": "marginRight",
+     "value": "10px"
+    }
+   ]
+  },
+  "inline-block": {
+   "steps": [
+    "Make <code>.tag</code> elements <code>display: inline-block</code> with a width of <code>80px</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<span class=\"tag\">One</span><span class=\"tag\">Two</span>",
+   "solution": "<style>\n  .tag { display: inline-block; width: 80px; }\n</style>\n<span class=\"tag\">One</span><span class=\"tag\">Two</span>",
+   "checks": [
+    {
+     "msg": "inline-block",
+     "sel": ".tag",
+     "prop": "display",
+     "value": "inline-block"
+    },
+    {
+     "msg": "width 80px",
+     "sel": ".tag",
+     "prop": "width",
+     "value": "80px"
+    }
+   ]
+  },
+  "align": {
+   "steps": [
+    "Center <code>.box</code> horizontally with <code>margin: 0 auto</code> and a width of <code>200px</code>",
+    "Center the text inside it"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\">Box</div>",
+   "solution": "<style>\n  .box { width: 200px; margin: 0 auto; text-align: center; }\n</style>\n<div class=\"box\">Box</div>",
+   "checks": [
+    {
+     "msg": "width 200px",
+     "sel": ".box",
+     "prop": "width",
+     "value": "200px"
+    },
+    {
+     "msg": "text centered",
+     "sel": ".box",
+     "prop": "textAlign",
+     "value": "center"
+    }
+   ]
+  },
+  "flexbox": {
+   "steps": [
+    "Make <code>.row</code> a flex container",
+    "Put <code>20px</code> of <code>gap</code> between the items and center them with <code>justify-content: center</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"row\"><div>1</div><div>2</div><div>3</div></div>",
+   "solution": "<style>\n  .row { display: flex; gap: 20px; justify-content: center; }\n</style>\n<div class=\"row\"><div>1</div><div>2</div><div>3</div></div>",
+   "checks": [
+    {
+     "msg": "display flex",
+     "sel": ".row",
+     "prop": "display",
+     "value": "flex"
+    },
+    {
+     "msg": "gap 20px",
+     "sel": ".row",
+     "prop": "columnGap",
+     "value": "20px"
+    },
+    {
+     "msg": "justify center",
+     "sel": ".row",
+     "prop": "justifyContent",
+     "value": "center"
+    }
+   ]
+  },
+  "grid": {
+   "steps": [
+    "Make <code>.grid</code> a grid with <code>3</code> equal columns (<code>repeat(3, 1fr)</code>)",
+    "Add a <code>10px</code> gap"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"grid\"><div>1</div><div>2</div><div>3</div><div>4</div></div>",
+   "solution": "<style>\n  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }\n</style>\n<div class=\"grid\"><div>1</div><div>2</div><div>3</div><div>4</div></div>",
+   "checks": [
+    {
+     "msg": "display grid",
+     "sel": ".grid",
+     "prop": "display",
+     "value": "grid"
+    },
+    {
+     "msg": "gap 10px",
+     "sel": ".grid",
+     "prop": "columnGap",
+     "value": "10px"
+    },
+    {
+     "msg": "three columns",
+     "sel": ".grid > div:nth-child(3)",
+     "prop": "display",
+     "value": "block"
+    }
+   ]
+  },
+  "aspect-ratio": {
+   "steps": [
+    "Give <code>.video</code> <code>width: 320px</code> and an <code>aspect-ratio</code> of <code>16 / 9</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"video\">Video</div>",
+   "solution": "<style>\n  .video { width: 320px; aspect-ratio: 16 / 9; }\n</style>\n<div class=\"video\">Video</div>",
+   "checks": [
+    {
+     "msg": "aspect ratio 16/9",
+     "sel": ".video",
+     "prop": "aspectRatio",
+     "value": "16 / 9"
+    },
+    {
+     "msg": "width 320px",
+     "sel": ".video",
+     "prop": "width",
+     "value": "320px"
+    }
+   ]
+  },
+  "combinators": {
+   "steps": [
+    "Make <code>&lt;p&gt;</code> elements that are direct children of <code>.box</code> red (<code>.box &gt; p</code>)",
+    "Make the <code>&lt;p&gt;</code> right after an <code>&lt;h2&gt;</code> blue (<code>h2 + p</code>)"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\"><p>Direct</p></div>\n<h2>H</h2>\n<p>After h2</p>",
+   "solution": "<style>\n  .box > p { color: red; }\n  h2 + p { color: blue; }\n</style>\n<div class=\"box\"><p>Direct</p></div>\n<h2>H</h2>\n<p>After h2</p>",
+   "checks": [
+    {
+     "msg": "direct child red",
+     "sel": ".box > p",
+     "prop": "color",
+     "value": "red"
+    },
+    {
+     "msg": "p after h2 blue",
+     "sel": "h2 + p",
+     "prop": "color",
+     "value": "blue"
+    }
+   ]
+  },
+  "attribute-selectors": {
+   "steps": [
+    "Style every link whose <code>target</code> is <code>_blank</code> with the colour <code>red</code>",
+    "Give every <code>input[type=&quot;text&quot;]</code> a <code>1px solid gray</code> border"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<a href=\"#\" target=\"_blank\">New tab</a>\n<input type=\"text\">",
+   "solution": "<style>\n  a[target=\"_blank\"] { color: red; }\n  input[type=\"text\"] { border: 1px solid gray; }\n</style>\n<a href=\"#\" target=\"_blank\">New tab</a>\n<input type=\"text\">",
+   "checks": [
+    {
+     "msg": "a[target=_blank] red",
+     "sel": "a[target=\"_blank\"]",
+     "prop": "color",
+     "value": "red"
+    },
+    {
+     "msg": "text input border",
+     "sel": "input[type=\"text\"]",
+     "prop": "borderTopWidth",
+     "value": "1px"
+    }
+   ]
+  },
+  "pseudo-classes": {
+   "steps": [
+    "Make the <code>&lt;button&gt;</code> <code>white</code> text on <code>green</code>",
+    "Make the first <code>&lt;li&gt;</code> bold (<code>:first-child</code>)"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<button>Go</button>\n<ul><li>One</li><li>Two</li></ul>",
+   "solution": "<style>\n  button { color: white; background-color: green; }\n  li:first-child { font-weight: bold; }\n</style>\n<button>Go</button>\n<ul><li>One</li><li>Two</li></ul>",
+   "checks": [
+    {
+     "msg": "button colours",
+     "sel": "button",
+     "prop": "backgroundColor",
+     "value": "green"
+    },
+    {
+     "msg": "first li bold",
+     "sel": "li:first-child",
+     "prop": "fontWeight",
+     "value": "700"
+    },
+    {
+     "msg": "second li normal",
+     "sel": "li:nth-child(2)",
+     "prop": "fontWeight",
+     "value": "400"
+    }
+   ]
+  },
+  "pseudo-elements": {
+   "steps": [
+    "Make the first letter of the <code>&lt;p&gt;</code> red with <code>p::first-letter</code>",
+    "Then add a rule so every paragraph has a blue left border of 4px"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<p>Hello world</p>",
+   "solution": "<style>\n  p::first-letter { color: red; }\n  p { border-left: 4px solid blue; }\n</style>\n<p>Hello world</p>",
+   "checks": [
+    {
+     "msg": "p has a 4px left border",
+     "sel": "p",
+     "prop": "borderLeftWidth",
+     "value": "4px"
+    },
+    {
+     "msg": "left border is blue",
+     "sel": "p",
+     "prop": "borderLeftColor",
+     "value": "blue"
+    }
+   ]
+  },
+  "specificity": {
+   "steps": [
+    "The paragraph has id <code>x</code> and class <code>y</code>. Make it <code>green</code> using the id selector",
+    "The id selector wins over the class selector"
+   ],
+   "starter": "<style>\n  .y { color: red; }\n  /* add your rule here */\n</style>\n<p id=\"x\" class=\"y\">Text</p>",
+   "solution": "<style>\n  .y { color: red; }\n  #x { color: green; }\n</style>\n<p id=\"x\" class=\"y\">Text</p>",
+   "checks": [
+    {
+     "msg": "the paragraph is green",
+     "sel": "p",
+     "prop": "color",
+     "value": "green"
+    }
+   ]
+  },
+  "important": {
+   "steps": [
+    "The <code>.y</code> rule below sets red. Make <code>p</code> <code>blue</code> with a normal rule that uses <code>!important</code>"
+   ],
+   "starter": "<style>\n  .y { color: red; }\n  /* add your rule here */\n</style>\n<p class=\"y\">Text</p>",
+   "solution": "<style>\n  .y { color: red; }\n  p { color: blue !important; }\n</style>\n<p class=\"y\">Text</p>",
+   "checks": [
+    {
+     "msg": "p is blue",
+     "sel": "p",
+     "prop": "color",
+     "value": "blue"
+    }
+   ]
+  },
+  "inheritance": {
+   "steps": [
+    "Set <code>color: purple</code> on the <code>.card</code> only, and see the child <code>&lt;p&gt;</code> inherit it",
+    "Make the <code>&lt;a&gt;</code> inside use <code>color: inherit</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"card\"><p>Child</p><a href=\"#\">Link</a></div>",
+   "solution": "<style>\n  .card { color: purple; }\n  a { color: inherit; }\n</style>\n<div class=\"card\"><p>Child</p><a href=\"#\">Link</a></div>",
+   "checks": [
+    {
+     "msg": "p is purple",
+     "sel": ".card p",
+     "prop": "color",
+     "value": "purple"
+    },
+    {
+     "msg": "link is purple",
+     "sel": ".card a",
+     "prop": "color",
+     "value": "purple"
+    }
+   ]
+  },
+  "opacity": {
+   "steps": [
+    "Make <code>.ghost</code> half see-through with <code>opacity: 0.5</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"ghost\">Ghost</div>",
+   "solution": "<style>\n  .ghost { opacity: 0.5; }\n</style>\n<div class=\"ghost\">Ghost</div>",
+   "checks": [
+    {
+     "msg": "opacity 0.5",
+     "sel": ".ghost",
+     "prop": "opacity",
+     "value": "0.5"
+    }
+   ]
+  },
+  "gradients": {
+   "steps": [
+    "Give <code>.hero</code> a <code>linear-gradient(red, blue)</code> background (use <code>background</code> or <code>background-image</code>)"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"hero\" style=\"height:80px\">Hero</div>",
+   "solution": "<style>\n  .hero { background: linear-gradient(red, blue); }\n</style>\n<div class=\"hero\" style=\"height:80px\">Hero</div>",
+   "checks": [
+    {
+     "msg": "has a linear gradient",
+     "sel": ".hero",
+     "prop": "backgroundImage",
+     "value": "linear-gradient(red, blue)"
+    }
+   ]
+  },
+  "shadows": {
+   "steps": [
+    "Give <code>.card</code> a box-shadow of <code>2px 2px 6px gray</code>",
+    "Give the <code>&lt;h1&gt;</code> a text-shadow of <code>1px 1px 2px black</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<div class=\"card\">Card</div>",
+   "solution": "<style>\n  .card { box-shadow: 2px 2px 6px gray; }\n  h1 { text-shadow: 1px 1px 2px black; }\n</style>\n<h1>Title</h1>\n<div class=\"card\">Card</div>",
+   "checks": [
+    {
+     "msg": "box-shadow",
+     "sel": ".card",
+     "prop": "boxShadow",
+     "value": "2px 2px 6px gray"
+    },
+    {
+     "msg": "text-shadow",
+     "sel": "h1",
+     "prop": "textShadow",
+     "value": "1px 1px 2px black"
+    }
+   ]
+  },
+  "filters": {
+   "steps": [
+    "Make <code>.pic</code> grayscale with <code>filter: grayscale(100%)</code>",
+    "Blur <code>.blur</code> by <code>4px</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"pic\" style=\"background:orange;height:40px\"></div>\n<div class=\"blur\">Blurry</div>",
+   "solution": "<style>\n  .pic { filter: grayscale(100%); }\n  .blur { filter: blur(4px); }\n</style>\n<div class=\"pic\" style=\"background:orange;height:40px\"></div>\n<div class=\"blur\">Blurry</div>",
+   "checks": [
+    {
+     "msg": "grayscale",
+     "sel": ".pic",
+     "prop": "filter",
+     "value": "grayscale(100%)"
+    },
+    {
+     "msg": "blur",
+     "sel": ".blur",
+     "prop": "filter",
+     "value": "blur(4px)"
+    }
+   ]
+  },
+  "2d-transforms": {
+   "steps": [
+    "Rotate <code>.box</code> by <code>45deg</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\">Box</div>",
+   "solution": "<style>\n  .box { transform: rotate(45deg); }\n</style>\n<div class=\"box\">Box</div>",
+   "checks": [
+    {
+     "msg": "rotate 45deg",
+     "sel": ".box",
+     "prop": "transform",
+     "value": "rotate(45deg)"
+    }
+   ]
+  },
+  "3d-transforms": {
+   "steps": [
+    "Rotate <code>.box</code> around the Y axis by <code>30deg</code> with <code>rotateY(30deg)</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\">Box</div>",
+   "solution": "<style>\n  .box { transform: rotateY(30deg); }\n</style>\n<div class=\"box\">Box</div>",
+   "checks": [
+    {
+     "msg": "rotateY 30deg",
+     "sel": ".box",
+     "prop": "transform",
+     "value": "rotateY(30deg)"
+    }
+   ]
+  },
+  "transitions": {
+   "steps": [
+    "Give <code>.btn</code> a <code>transition</code> of <code>background-color 0.3s</code>",
+    "Make its hover colour different"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<button class=\"btn\">Hover</button>",
+   "solution": "<style>\n  .btn { transition: background-color 0.3s; }\n  .btn:hover { background-color: orange; }\n</style>\n<button class=\"btn\">Hover</button>",
+   "checks": [
+    {
+     "msg": "transition property",
+     "sel": ".btn",
+     "prop": "transitionProperty",
+     "value": "background-color"
+    },
+    {
+     "msg": "duration 0.3s",
+     "sel": ".btn",
+     "prop": "transitionDuration",
+     "value": "0.3s"
+    }
+   ]
+  },
+  "animations": {
+   "steps": [
+    "Create <code>@keyframes pulse</code> that goes from <code>opacity: 1</code> to <code>opacity: 0.3</code>",
+    "Apply it to <code>.dot</code> with <code>animation: pulse 1s infinite</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"dot\">Dot</div>",
+   "solution": "<style>\n  @keyframes pulse { from { opacity: 1; } to { opacity: 0.3; } }\n  .dot { animation: pulse 1s infinite; }\n</style>\n<div class=\"dot\">Dot</div>",
+   "checks": [
+    {
+     "msg": "animation name pulse",
+     "sel": ".dot",
+     "prop": "animationName",
+     "value": "pulse"
+    },
+    {
+     "msg": "duration 1s",
+     "sel": ".dot",
+     "prop": "animationDuration",
+     "value": "1s"
+    },
+    {
+     "msg": "infinite",
+     "sel": ".dot",
+     "prop": "animationIterationCount",
+     "value": "infinite"
+    }
+   ]
+  },
+  "variables": {
+   "steps": [
+    "Define <code>--brand: teal</code> on <code>:root</code>",
+    "Use it with <code>var(--brand)</code> for the <code>&lt;h1&gt;</code> colour"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "solution": "<style>\n  :root { --brand: teal; }\n  h1 { color: var(--brand); }\n</style>\n<h1>Title</h1>\n<p>Some text</p>",
+   "checks": [
+    {
+     "msg": "h1 is teal",
+     "sel": "h1",
+     "prop": "color",
+     "value": "teal"
+    }
+   ]
+  },
+  "math-functions": {
+   "steps": [
+    "Give <code>.box</code> a width of <code>calc(100% - 40px)</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\">Box</div>",
+   "solution": "<style>\n  .box { width: calc(100% - 40px); }\n</style>\n<div class=\"box\">Box</div>",
+   "checks": [
+    {
+     "msg": "width is 100% - 40px",
+     "sel": ".box",
+     "prop": "width",
+     "value": "calc(100% - 40px)"
+    }
+   ]
+  },
+  "counters": {
+   "steps": [
+    "Reset a counter named <code>step</code> on <code>body</code>",
+    "Increment it on every <code>h2</code> and show it with <code>h2::before</code> using <code>counter(step)</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<h2>Intro</h2>\n<h2>Body</h2>",
+   "solution": "<style>\n  body { counter-reset: step; }\n  h2 { counter-increment: step; }\n  h2::before { content: counter(step) '. '; }\n</style>\n<h2>Intro</h2>\n<h2>Body</h2>",
+   "checks": [
+    {
+     "msg": "body resets step",
+     "sel": "body",
+     "prop": "counterReset",
+     "value": "step 0"
+    },
+    {
+     "msg": "h2 increments step",
+     "sel": "h2",
+     "prop": "counterIncrement",
+     "value": "step 1"
+    }
+   ]
+  },
+  "scroll-behavior": {
+   "steps": [
+    "Make the page scroll smoothly: <code>html { scroll-behavior: smooth; }</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<a href=\"#end\">Go</a>\n<div style=\"height:600px\"></div>\n<p id=\"end\">End</p>",
+   "solution": "<style>\n  html { scroll-behavior: smooth; }\n</style>\n<a href=\"#end\">Go</a>\n<div style=\"height:600px\"></div>\n<p id=\"end\">End</p>",
+   "checks": [
+    {
+     "msg": "html scroll-behavior smooth",
+     "sel": "html",
+     "prop": "scrollBehavior",
+     "value": "smooth"
+    }
+   ]
+  },
+  "cursors": {
+   "steps": [
+    "Make <code>.btn</code> show a pointer cursor",
+    "Make <code>.no</code> show the <code>not-allowed</code> cursor"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"btn\">Click</div>\n<div class=\"no\">Disabled</div>",
+   "solution": "<style>\n  .btn { cursor: pointer; }\n  .no { cursor: not-allowed; }\n</style>\n<div class=\"btn\">Click</div>\n<div class=\"no\">Disabled</div>",
+   "checks": [
+    {
+     "msg": "pointer",
+     "sel": ".btn",
+     "prop": "cursor",
+     "value": "pointer"
+    },
+    {
+     "msg": "not-allowed",
+     "sel": ".no",
+     "prop": "cursor",
+     "value": "not-allowed"
+    }
+   ]
+  },
+  "nesting": {
+   "steps": [
+    "Write <code>.card</code> with a nested rule <code>p { color: red; }</code> inside it (CSS nesting)"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"card\"><p>Inside</p></div>\n<p>Outside</p>",
+   "solution": "<style>\n  .card {\n    p { color: red; }\n  }\n</style>\n<div class=\"card\"><p>Inside</p></div>\n<p>Outside</p>",
+   "checks": [
+    {
+     "msg": "p inside .card is red",
+     "sel": ".card p",
+     "prop": "color",
+     "value": "red"
+    }
+   ]
+  },
+  "images": {
+   "steps": [
+    "Give <code>.thumb</code> a <code>50%</code> border-radius to make it round",
+    "Give it a <code>3px solid white</code> border"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"thumb\" style=\"width:60px;height:60px;background:orange\"></div>",
+   "solution": "<style>\n  .thumb { border-radius: 50%; border: 3px solid white; }\n</style>\n<div class=\"thumb\" style=\"width:60px;height:60px;background:orange\"></div>",
+   "checks": [
+    {
+     "msg": "thumb is round",
+     "sel": ".thumb",
+     "prop": "borderTopLeftRadius",
+     "value": "50%"
+    },
+    {
+     "msg": "3px border",
+     "sel": ".thumb",
+     "prop": "borderTopWidth",
+     "value": "3px"
+    }
+   ]
+  },
+  "object-fit": {
+   "steps": [
+    "Make <code>.pic</code> fill its box without stretching with <code>object-fit: cover</code>",
+    "Give it <code>width: 200px</code> and <code>height: 100px</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<img class=\"pic\" alt=\"\" src=\"data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27300%27 height=%27300%27%3E%3Crect width=%27300%27 height=%27300%27 fill=%27orange%27/%3E%3C/svg%3E\">",
+   "solution": "<style>\n  .pic { width: 200px; height: 100px; object-fit: cover; }\n</style>\n<img class=\"pic\" alt=\"\" src=\"data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27300%27 height=%27300%27%3E%3Crect width=%27300%27 height=%27300%27 fill=%27orange%27/%3E%3C/svg%3E\">",
+   "checks": [
+    {
+     "msg": "object-fit cover",
+     "sel": ".pic",
+     "prop": "objectFit",
+     "value": "cover"
+    },
+    {
+     "msg": "width 200px",
+     "sel": ".pic",
+     "prop": "width",
+     "value": "200px"
+    },
+    {
+     "msg": "height 100px",
+     "sel": ".pic",
+     "prop": "height",
+     "value": "100px"
+    }
+   ]
+  },
+  "buttons": {
+   "steps": [
+    "Style <code>.btn</code>: <code>background-color: green</code>, <code>color: white</code>, <code>padding: 10px 20px</code>, no border, <code>border-radius: 6px</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<button class=\"btn\">Save</button>",
+   "solution": "<style>\n  .btn { background-color: green; color: white; padding: 10px 20px; border: none; border-radius: 6px; }\n</style>\n<button class=\"btn\">Save</button>",
+   "checks": [
+    {
+     "msg": "green background",
+     "sel": ".btn",
+     "prop": "backgroundColor",
+     "value": "green"
+    },
+    {
+     "msg": "white text",
+     "sel": ".btn",
+     "prop": "color",
+     "value": "white"
+    },
+    {
+     "msg": "padding",
+     "sel": ".btn",
+     "prop": "paddingTop",
+     "value": "10px"
+    },
+    {
+     "msg": "rounded",
+     "sel": ".btn",
+     "prop": "borderTopLeftRadius",
+     "value": "6px"
+    }
+   ]
+  },
+  "pagination": {
+   "steps": [
+    "Show <code>.pages a</code> links side by side with <code>display: inline-block</code> and <code>8px 12px</code> padding",
+    "Give the <code>.active</code> link a <code>blue</code> background"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"pages\"><a href=\"#\">1</a><a class=\"active\" href=\"#\">2</a><a href=\"#\">3</a></div>",
+   "solution": "<style>\n  .pages a { display: inline-block; padding: 8px 12px; }\n  .pages .active { background-color: blue; }\n</style>\n<div class=\"pages\"><a href=\"#\">1</a><a class=\"active\" href=\"#\">2</a><a href=\"#\">3</a></div>",
+   "checks": [
+    {
+     "msg": "links inline-block",
+     "sel": ".pages a",
+     "prop": "display",
+     "value": "inline-block"
+    },
+    {
+     "msg": "padding",
+     "sel": ".pages a",
+     "prop": "paddingLeft",
+     "value": "12px"
+    },
+    {
+     "msg": "active blue",
+     "sel": ".active",
+     "prop": "backgroundColor",
+     "value": "blue"
+    }
+   ]
+  },
+  "tooltips": {
+   "steps": [
+    "Make <code>.tip</code> <code>position: relative</code>",
+    "Make its <code>.tip-text</code> <code>position: absolute</code> and hidden with <code>visibility: hidden</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<span class=\"tip\">Hover<span class=\"tip-text\">Tooltip</span></span>",
+   "solution": "<style>\n  .tip { position: relative; }\n  .tip-text { position: absolute; visibility: hidden; }\n  .tip:hover .tip-text { visibility: visible; }\n</style>\n<span class=\"tip\">Hover<span class=\"tip-text\">Tooltip</span></span>",
+   "checks": [
+    {
+     "msg": ".tip is relative",
+     "sel": ".tip",
+     "prop": "position",
+     "value": "relative"
+    },
+    {
+     "msg": ".tip-text absolute",
+     "sel": ".tip-text",
+     "prop": "position",
+     "value": "absolute"
+    },
+    {
+     "msg": ".tip-text hidden",
+     "sel": ".tip-text",
+     "prop": "visibility",
+     "value": "hidden"
+    }
+   ]
+  },
+  "navbar": {
+   "steps": [
+    "Make the <code>&lt;ul&gt;</code> a horizontal menu: <code>list-style-type: none</code> and each <code>&lt;li&gt;</code> <code>display: inline-block</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<ul class=\"nav\"><li>Home</li><li>About</li></ul>",
+   "solution": "<style>\n  .nav { list-style-type: none; padding: 0; }\n  .nav li { display: inline-block; }\n</style>\n<ul class=\"nav\"><li>Home</li><li>About</li></ul>",
+   "checks": [
+    {
+     "msg": "no bullets",
+     "sel": ".nav",
+     "prop": "listStyleType",
+     "value": "none"
+    },
+    {
+     "msg": "li inline-block",
+     "sel": ".nav li",
+     "prop": "display",
+     "value": "inline-block"
+    }
+   ]
+  },
+  "dropdowns": {
+   "steps": [
+    "Hide <code>.menu</code> with <code>display: none</code>",
+    "Show it when you hover <code>.dd</code>: <code>.dd:hover .menu</code> <code>display: block</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"dd\">Menu<div class=\"menu\">Item</div></div>",
+   "solution": "<style>\n  .menu { display: none; }\n  .dd:hover .menu { display: block; }\n</style>\n<div class=\"dd\">Menu<div class=\"menu\">Item</div></div>",
+   "checks": [
+    {
+     "msg": ".menu hidden",
+     "sel": ".menu",
+     "prop": "display",
+     "value": "none"
+    }
+   ]
+  },
+  "forms": {
+   "steps": [
+    "Give every text input <code>padding: 8px</code>, a <code>1px solid gray</code> border and <code>width: 100%</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<input type=\"text\" placeholder=\"Name\">",
+   "solution": "<style>\n  input { padding: 8px; border: 1px solid gray; width: 100%; box-sizing: border-box; }\n</style>\n<input type=\"text\" placeholder=\"Name\">",
+   "checks": [
+    {
+     "msg": "padding 8px",
+     "sel": "input",
+     "prop": "paddingTop",
+     "value": "8px"
+    },
+    {
+     "msg": "border 1px",
+     "sel": "input",
+     "prop": "borderTopWidth",
+     "value": "1px"
+    }
+   ]
+  },
+  "media-queries": {
+   "steps": [
+    "Make the <code>body</code> background <code>lightblue</code>",
+    "On screens up to <code>600px</code> wide make it <code>pink</code> using <code>@media (max-width: 600px)</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<p>Resize me</p>",
+   "solution": "<style>\n  body { background-color: lightblue; }\n  @media (max-width: 600px) { body { background-color: pink; } }\n</style>\n<p>Resize me</p>",
+   "checks": [
+    {
+     "msg": "body is lightblue or pink",
+     "sel": "body",
+     "prop": "backgroundColor",
+     "value": "lightblue",
+     "any": [
+      "lightblue",
+      "pink"
+     ]
+    }
+   ]
+  },
+  "responsive": {
+   "steps": [
+    "Make <code>.box</code> fluid: <code>width: 100%</code> but never wider than <code>500px</code>",
+    "Add <code>box-sizing: border-box</code>"
+   ],
+   "starter": "<style>\n  /* write your CSS here */\n</style>\n<div class=\"box\">Box</div>",
+   "solution": "<style>\n  .box { width: 100%; max-width: 500px; box-sizing: border-box; }\n</style>\n<div class=\"box\">Box</div>",
+   "checks": [
+    {
+     "msg": "max-width 500px",
+     "sel": ".box",
+     "prop": "maxWidth",
+     "value": "500px"
+    },
+    {
+     "msg": "border-box",
+     "sel": ".box",
+     "prop": "boxSizing",
+     "value": "border-box"
+    }
+   ]
+  }
+ }
+}

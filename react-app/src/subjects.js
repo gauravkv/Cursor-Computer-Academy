@@ -30,6 +30,8 @@ import sql_programs from './data/sql/programs.json'
 import sql_quiz from './data/sql/quiz.json'
 import sql_challenges from './data/sql/challenges.json'
 import html_challenges from './data/html/challenges.json'
+import css_challenges from './data/css/challenges.json'
+import js_challenges from './data/javascript/challenges.json'
 
 const DATA = {
   python: { theory: python_theory, programs: python_programs, quiz: python_quiz },
@@ -38,8 +40,8 @@ const DATA = {
   php: { theory: php_theory, programs: php_programs, quiz: php_quiz },
   advjava: { theory: advjava_theory, programs: advjava_programs, quiz: advjava_quiz },
   html: { theory: html_theory, programs: html_programs, quiz: html_quiz, challenges: html_challenges },
-  css: { theory: css_theory, programs: css_programs, quiz: css_quiz },
-  javascript: { theory: javascript_theory, programs: javascript_programs, quiz: javascript_quiz },
+  css: { theory: css_theory, programs: css_programs, quiz: css_quiz, challenges: css_challenges },
+  javascript: { theory: javascript_theory, programs: javascript_programs, quiz: javascript_quiz, challenges: js_challenges },
   sql: { theory: sql_theory, programs: sql_programs, quiz: sql_quiz, challenges: sql_challenges },
 }
 

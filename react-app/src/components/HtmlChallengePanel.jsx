@@ -1,15 +1,16 @@
 import { useMemo, useState } from 'react'
 import CodeBlock from './CodeBlock.jsx'
 import { checkHtml } from '../htmlEngine.js'
+import { checkCss } from '../cssEngine.js'
 
 /** HTML code challenge: edit the starter code, see it live, and tick off each requirement. */
-export default function HtmlChallengePanel({ topicLabel, challenge }) {
+export default function HtmlChallengePanel({ topicLabel, challenge, kind = 'html' }) {
   const [tab, setTab] = useState('code')
   const [code, setCode] = useState(challenge.starter || '')
   const [results, setResults] = useState(null)
   const [shown, setShown] = useState(code) // preview refreshes when the student checks
 
-  const check = () => { setResults(checkHtml(code, challenge.checks)); setShown(code) }
+  const check = async () => { setShown(code); setResults(kind === 'css' ? await checkCss(code, challenge.checks) : checkHtml(code, challenge.checks)) }
   const done = results ? results.filter((r) => r.pass).length : 0
   const ok = results && done === results.length
   const srcDoc = useMemo(() => shown, [shown])
@@ -18,7 +19,7 @@ export default function HtmlChallengePanel({ topicLabel, challenge }) {
     <div>
       <p className="eyebrow">Code challenge</p>
       <h1 className="page-title mt-2 !text-3xl">{topicLabel}</h1>
-      <p className="page-lead">Edit the code to do what the instructions ask. Press Check code to see your page and tick off each requirement.</p>
+      <p className="page-lead">{kind === 'css' ? 'Write the CSS the instructions ask for. Press Check code to see your page and tick off each requirement.' : 'Edit the code to do what the instructions ask. Press Check code to see your page and tick off each requirement.'}</p>
 
       <section className="card mt-6 p-5" aria-label="Instructions">
         <h2 className="section-title !text-base">Instructions</h2>
@@ -36,11 +37,11 @@ export default function HtmlChallengePanel({ topicLabel, challenge }) {
           {tab === 'code' && <button type="button" onClick={check} disabled={!code.trim()} className="btn btn-sm btn-primary ml-auto">Check code</button>}
         </div>
         {tab === 'code' ? (
-          <textarea value={code} onChange={(e) => setCode(e.target.value)} spellCheck={false} autoCapitalize="off" autoCorrect="off" rows={9} aria-label="HTML editor"
+          <textarea value={code} onChange={(e) => setCode(e.target.value)} spellCheck={false} autoCapitalize="off" autoCorrect="off" rows={9} aria-label={kind === 'css' ? 'CSS editor' : 'HTML editor'}
             onKeyDown={(e) => { if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') { e.preventDefault(); if (code.trim()) check() } }}
             className="block w-full resize-y bg-transparent px-4 py-3 font-mono text-[13px] leading-[1.75] text-[#e6edf8] outline-none sm:text-sm" />
         ) : (
-          <div className="p-3"><CodeBlock code={challenge.solution} lang="HTML" /><p className="px-1 pb-1 text-xs text-[#9db0cc]">Other correct pages are accepted too: we check what the page contains, not the exact wording.</p></div>
+          <div className="p-3"><CodeBlock code={challenge.solution} lang={kind === 'css' ? 'HTML' : 'HTML'} /><p className="px-1 pb-1 text-xs text-[#9db0cc]">Other correct pages are accepted too: we check what the page contains and how it looks, not the exact wording.</p></div>
         )}
       </section>
 

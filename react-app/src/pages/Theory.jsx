@@ -13,6 +13,7 @@ import { CloseIcon, ListIcon } from '../components/icons.jsx'
 import { usePageMeta, subjectStats } from '../usePageMeta.js'
 import { META } from '../seoText.js'
 
+const JsChallengePanel = lazy(() => import('../components/JsChallengePanel.jsx'))
 const HtmlChallengePanel = lazy(() => import('../components/HtmlChallengePanel.jsx'))
 const ChallengePanel = lazy(() => import('../components/ChallengePanel.jsx')) // loads the SQL engine only when a challenge opens
 
@@ -114,8 +115,10 @@ export default function Theory({ challenge = false }) {
           {challenge ? (
             <article className="card min-w-0 p-5 sm:p-8">
               <Suspense fallback={<p className="text-sm text-muted">Loading the challenge…</p>}>
-                {s.challenges.kind === 'html'
-                  ? <HtmlChallengePanel key={topic.id} topicLabel={`Challenge: ${topic.label.trim()}`} challenge={ch} />
+                {s.challenges.kind === 'html' || s.challenges.kind === 'css'
+                  ? <HtmlChallengePanel key={topic.id} kind={s.challenges.kind} topicLabel={`Challenge: ${topic.label.trim()}`} challenge={ch} />
+                  : s.challenges.kind === 'js'
+                  ? <JsChallengePanel key={topic.id} topicLabel={`Challenge: ${topic.label.trim()}`} challenge={ch} />
                   : <ChallengePanel key={topic.id} topicLabel={`Challenge: ${topic.label.trim()}`} challenge={ch} db={s.challenges.db} />}
               </Suspense>
               <PrevNext prev={{ to: topicUrl, label: `Back to the ${topic.label.trim()} lesson` }} next={idx < topics.length - 1 ? link(topics[idx + 1]) : null} />
@@ -130,7 +133,7 @@ export default function Theory({ challenge = false }) {
             </div>
             {ch && (
               <div className="mt-8 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-brand-50 px-5 py-4">
-                <div><div className="font-semibold text-ink">Test yourself</div><div className="text-sm text-muted">{s.challenges.kind === 'html' ? 'Write a little HTML for this topic and tick off each requirement.' : 'Write a short query for this topic and check it on sample tables.'}</div></div>
+                <div><div className="font-semibold text-ink">Test yourself</div><div className="text-sm text-muted">{{ html: 'Write a little HTML for this topic and tick off each requirement.', css: 'Write a little CSS for this topic and tick off each requirement.', js: 'Write a little JavaScript for this topic and check what it prints.' }[s.challenges.kind] || 'Write a short query for this topic and check it on sample tables.'}</div></div>
                 <Link to={`${topicUrl}/challenge`} className="btn btn-primary">Take the challenge</Link>
               </div>
             )}

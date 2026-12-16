@@ -1,0 +1,686 @@
+{
+ "kind": "js",
+ "items": {
+  "intro": {
+   "steps": [
+    "Print the text <code>Hello, JavaScript!</code> with <code>console.log</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(\"Hello, JavaScript!\");"
+  },
+  "output": {
+   "steps": [
+    "Print the number <code>42</code>",
+    "Print the text <code>done</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(42);\nconsole.log(\"done\");"
+  },
+  "statements": {
+   "steps": [
+    "Create <code>a = 4</code> and <code>b = 6</code> and print their sum"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "let a = 4;\nlet b = 6;\nconsole.log(a + b);",
+   "needs": [
+    {
+     "msg": "use two variables",
+     "re": "\\blet\\b|\\bconst\\b|\\bvar\\b"
+    }
+   ]
+  },
+  "syntax": {
+   "steps": [
+    "Create a variable <code>city</code> holding <code>Pune</code> and print it",
+    "Print <code>city.length</code> on the next line"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const city = \"Pune\";\nconsole.log(city);\nconsole.log(city.length);"
+  },
+  "comments": {
+   "steps": [
+    "Write a comment line, then print <code>commented</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "// this is a comment\nconsole.log(\"commented\");",
+   "needs": [
+    {
+     "msg": "include a // comment",
+     "re": "//|/\\*"
+    }
+   ]
+  },
+  "variables": {
+   "steps": [
+    "Use <code>const</code> for <code>PI = 3.14</code> and <code>let</code> for <code>r = 2</code>",
+    "Print the area <code>PI * r * r</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const PI = 3.14;\nlet r = 2;\nconsole.log(PI * r * r);",
+   "needs": [
+    {
+     "msg": "use const",
+     "re": "\\bconst\\b"
+    },
+    {
+     "msg": "use let",
+     "re": "\\blet\\b"
+    }
+   ]
+  },
+  "operators": {
+   "steps": [
+    "Print the result of <code>10 % 3</code>",
+    "Print <code>2 ** 5</code>",
+    "Print <code>7 / 2</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(10 % 3);\nconsole.log(2 ** 5);\nconsole.log(7 / 2);"
+  },
+  "bitwise": {
+   "steps": [
+    "Print <code>5 &amp; 3</code> and <code>5 | 3</code>",
+    "Print <code>5 ^ 3</code> and <code>1 &lt;&lt; 3</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(5 & 3);\nconsole.log(5 | 3);\nconsole.log(5 ^ 3);\nconsole.log(1 << 3);",
+   "needs": [
+    {
+     "msg": "use a bitwise operator",
+     "re": "&|\\||\\^|<<|>>"
+    }
+   ]
+  },
+  "data-types": {
+   "steps": [
+    "Print <code>typeof</code> of the number <code>5</code>, the string <code>&quot;5&quot;</code> and <code>true</code> on three lines"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(typeof 5);\nconsole.log(typeof \"5\");\nconsole.log(typeof true);",
+   "needs": [
+    {
+     "msg": "use typeof",
+     "re": "typeof"
+    }
+   ]
+  },
+  "conditions": {
+   "steps": [
+    "Set <code>age = 20</code>",
+    "Print <code>adult</code> if age is 18 or more, otherwise print <code>minor</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const age = 20;\nif (age >= 18) {\n  console.log(\"adult\");\n} else {\n  console.log(\"minor\");\n}",
+   "needs": [
+    {
+     "msg": "use if",
+     "re": "\\bif\\b|\\?"
+    }
+   ]
+  },
+  "loops": {
+   "steps": [
+    "Use a <code>for</code> loop to print the numbers <code>1</code> to <code>5</code>, one per line"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "for (let i = 1; i <= 5; i++) {\n  console.log(i);\n}",
+   "needs": [
+    {
+     "msg": "use a for loop",
+     "re": "\\bfor\\b"
+    }
+   ]
+  },
+  "break-continue": {
+   "steps": [
+    "Loop from <code>1</code> to <code>10</code>",
+    "Skip <code>3</code> with <code>continue</code> and stop at <code>6</code> with <code>break</code>, printing the rest"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "for (let i = 1; i <= 10; i++) {\n  if (i === 3) continue;\n  if (i === 6) break;\n  console.log(i);\n}",
+   "needs": [
+    {
+     "msg": "use continue",
+     "re": "continue"
+    },
+    {
+     "msg": "use break",
+     "re": "break"
+    }
+   ]
+  },
+  "comparisons": {
+   "steps": [
+    "Print the result of <code>5 == &quot;5&quot;</code> and <code>5 === &quot;5&quot;</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(5 == \"5\");\nconsole.log(5 === \"5\");"
+  },
+  "type-conversion": {
+   "steps": [
+    "Convert the string <code>&quot;42&quot;</code> to a number and print it plus <code>8</code>",
+    "Convert the number <code>7</code> to a string and print its <code>length</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(Number(\"42\") + 8);\nconsole.log(String(7).length);"
+  },
+  "errors": {
+   "steps": [
+    "Use <code>try</code>/<code>catch</code> to run <code>JSON.parse(&quot;{bad&quot;)</code>",
+    "In the <code>catch</code> block print <code>invalid json</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "try {\n  JSON.parse(\"{bad\");\n} catch (e) {\n  console.log(\"invalid json\");\n}",
+   "needs": [
+    {
+     "msg": "use try and catch",
+     "re": "try[\\s\\S]*catch"
+    }
+   ]
+  },
+  "scope": {
+   "steps": [
+    "Declare <code>x = 1</code> outside a function and <code>x = 2</code> inside it",
+    "Print the inner value inside the function and the outer value after calling it"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "let x = 1;\nfunction show() {\n  let x = 2;\n  console.log(x);\n}\nshow();\nconsole.log(x);"
+  },
+  "hoisting": {
+   "steps": [
+    "Call a function declaration <code>hi()</code> BEFORE it is written, and print <code>hoisted</code> from it"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "hi();\nfunction hi() {\n  console.log(\"hoisted\");\n}",
+   "needs": [
+    {
+     "msg": "call before the declaration",
+     "re": "^[\\s\\S]*hi\\(\\)[\\s\\S]*function\\s+hi"
+    }
+   ]
+  },
+  "functions": {
+   "steps": [
+    "Write a function <code>square(n)</code> that returns <code>n * n</code>",
+    "Print <code>square(7)</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "function square(n) {\n  return n * n;\n}\nconsole.log(square(7));",
+   "needs": [
+    {
+     "msg": "write a function",
+     "re": "function|=>"
+    }
+   ]
+  },
+  "arrow-functions": {
+   "steps": [
+    "Write an arrow function <code>double</code> that doubles a number",
+    "Print <code>double(21)</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const double = (n) => n * 2;\nconsole.log(double(21));",
+   "needs": [
+    {
+     "msg": "use an arrow function",
+     "re": "=>"
+    }
+   ]
+  },
+  "this": {
+   "steps": [
+    "Make an object <code>user</code> with <code>name: &quot;Asha&quot;</code> and a method <code>greet</code> that prints <code>Hi, Asha</code> using <code>this.name</code>",
+    "Call the method"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const user = {\n  name: \"Asha\",\n  greet() {\n    console.log(\"Hi, \" + this.name);\n  }\n};\nuser.greet();",
+   "needs": [
+    {
+     "msg": "use this",
+     "re": "this\\."
+    }
+   ]
+  },
+  "closures": {
+   "steps": [
+    "Write <code>makeCounter()</code> that returns a function; each call of that function returns the next number starting at <code>1</code>",
+    "Call the returned function three times and print each result"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "function makeCounter() {\n  let n = 0;\n  return () => ++n;\n}\nconst next = makeCounter();\nconsole.log(next());\nconsole.log(next());\nconsole.log(next());",
+   "needs": [
+    {
+     "msg": "return a function",
+     "re": "return\\s*(\\(|function|[a-z]+\\s*=>)|=>"
+    }
+   ]
+  },
+  "recursion": {
+   "steps": [
+    "Write a recursive function <code>fact(n)</code>",
+    "Print <code>fact(5)</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "function fact(n) {\n  return n <= 1 ? 1 : n * fact(n - 1);\n}\nconsole.log(fact(5));",
+   "needs": [
+    {
+     "msg": "call fact inside itself",
+     "re": "fact\\s*\\([^)]*\\)[\\s\\S]*fact\\s*\\("
+    }
+   ]
+  },
+  "callbacks": {
+   "steps": [
+    "Write <code>repeat(n, fn)</code> that calls <code>fn</code> <code>n</code> times with the index",
+    "Use it to print <code>0</code>, <code>1</code>, <code>2</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "function repeat(n, fn) {\n  for (let i = 0; i < n; i++) fn(i);\n}\nrepeat(3, (i) => console.log(i));"
+  },
+  "strings": {
+   "steps": [
+    "Create the string <code>Hello World</code>",
+    "Print its length, its first character and its last character on three lines"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const s = \"Hello World\";\nconsole.log(s.length);\nconsole.log(s[0]);\nconsole.log(s[s.length - 1]);"
+  },
+  "string-methods": {
+   "steps": [
+    "Print <code>&quot;  hello  &quot;</code> trimmed and in upper case",
+    "Print the result of <code>&quot;a-b-c&quot;.split(&quot;-&quot;)</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(\"  hello  \".trim().toUpperCase());\nconsole.log(\"a-b-c\".split(\"-\"));",
+   "needs": [
+    {
+     "msg": "use trim",
+     "re": "trim"
+    },
+    {
+     "msg": "use split",
+     "re": "split"
+    }
+   ]
+  },
+  "template-literals": {
+   "steps": [
+    "With <code>name = &quot;Ravi&quot;</code> and <code>age = 17</code>, print <code>Ravi is 17 years old</code> using a template literal"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const name = \"Ravi\";\nconst age = 17;\nconsole.log(`${name} is ${age} years old`);",
+   "needs": [
+    {
+     "msg": "use a template literal",
+     "re": "`[^`]*\\$\\{"
+    }
+   ]
+  },
+  "numbers": {
+   "steps": [
+    "Print <code>0.1 + 0.2</code>",
+    "Print <code>(0.1 + 0.2).toFixed(2)</code>",
+    "Print <code>parseInt(&quot;15px&quot;)</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(0.1 + 0.2);\nconsole.log((0.1 + 0.2).toFixed(2));\nconsole.log(parseInt(\"15px\"));"
+  },
+  "math": {
+   "steps": [
+    "Print the largest of <code>3, 9, 4</code> with <code>Math.max</code>",
+    "Print <code>Math.round(4.6)</code> and <code>Math.floor(4.6)</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(Math.max(3, 9, 4));\nconsole.log(Math.round(4.6));\nconsole.log(Math.floor(4.6));",
+   "needs": [
+    {
+     "msg": "use Math.max",
+     "re": "Math\\.max"
+    }
+   ]
+  },
+  "dates": {
+   "steps": [
+    "Create the date <code>new Date(2024, 0, 15)</code> (15 January 2024)",
+    "Print its <code>getFullYear()</code> and <code>getDate()</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const d = new Date(2024, 0, 15);\nconsole.log(d.getFullYear());\nconsole.log(d.getDate());",
+   "needs": [
+    {
+     "msg": "use new Date",
+     "re": "new Date"
+    }
+   ]
+  },
+  "regex": {
+   "steps": [
+    "Test whether <code>&quot;abc123&quot;</code> contains a digit using a regular expression and print the result",
+    "Print the digits found with <code>match</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(/\\d/.test(\"abc123\"));\nconsole.log(\"abc123\".match(/\\d+/)[0]);",
+   "needs": [
+    {
+     "msg": "use a regular expression",
+     "re": "/[^/\\n]+/"
+    }
+   ]
+  },
+  "arrays": {
+   "steps": [
+    "Create the array <code>[10, 20, 30]</code>",
+    "Push <code>40</code>, then print the array and its length"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const a = [10, 20, 30];\na.push(40);\nconsole.log(a);\nconsole.log(a.length);",
+   "needs": [
+    {
+     "msg": "use push",
+     "re": "push"
+    }
+   ]
+  },
+  "array-methods": {
+   "steps": [
+    "From <code>[1, 2, 3, 4]</code> make a new array of the doubles with <code>map</code>",
+    "Print the evens with <code>filter</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const n = [1, 2, 3, 4];\nconsole.log(n.map((x) => x * 2));\nconsole.log(n.filter((x) => x % 2 === 0));",
+   "needs": [
+    {
+     "msg": "use map",
+     "re": "\\.map\\("
+    },
+    {
+     "msg": "use filter",
+     "re": "\\.filter\\("
+    }
+   ]
+  },
+  "array-sort": {
+   "steps": [
+    "Sort <code>[10, 9, 1, 100]</code> numerically (smallest first) and print it"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const a = [10, 9, 1, 100];\na.sort((x, y) => x - y);\nconsole.log(a);",
+   "needs": [
+    {
+     "msg": "pass a compare function",
+     "re": "sort\\(\\s*\\(?\\w+\\s*,\\s*\\w+\\)?\\s*=>|sort\\(\\s*function"
+    }
+   ]
+  },
+  "array-iteration": {
+   "steps": [
+    "Add up <code>[5, 10, 15]</code> with <code>reduce</code> and print the total",
+    "Print the first value greater than <code>7</code> with <code>find</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const a = [5, 10, 15];\nconsole.log(a.reduce((s, x) => s + x, 0));\nconsole.log(a.find((x) => x > 7));",
+   "needs": [
+    {
+     "msg": "use reduce",
+     "re": "reduce"
+    },
+    {
+     "msg": "use find",
+     "re": "\\.find\\("
+    }
+   ]
+  },
+  "sets": {
+   "steps": [
+    "Make a Set from <code>[1, 2, 2, 3, 3]</code> and print its <code>size</code>",
+    "Print whether it <code>has</code> <code>2</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const s = new Set([1, 2, 2, 3, 3]);\nconsole.log(s.size);\nconsole.log(s.has(2));",
+   "needs": [
+    {
+     "msg": "use Set",
+     "re": "new Set"
+    }
+   ]
+  },
+  "maps": {
+   "steps": [
+    "Make a Map with <code>&quot;a&quot;</code> -> <code>1</code> and <code>&quot;b&quot;</code> -> <code>2</code>",
+    "Print the value of <code>&quot;b&quot;</code> and the map <code>size</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const m = new Map([[\"a\", 1], [\"b\", 2]]);\nconsole.log(m.get(\"b\"));\nconsole.log(m.size);",
+   "needs": [
+    {
+     "msg": "use Map",
+     "re": "new Map"
+    }
+   ]
+  },
+  "destructuring": {
+   "steps": [
+    "From <code>const [x, y] = [3, 4]</code> and <code>const {name} = {name: &quot;Isha&quot;}</code> print <code>x + y</code> and <code>name</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const [x, y] = [3, 4];\nconst { name } = { name: \"Isha\" };\nconsole.log(x + y);\nconsole.log(name);",
+   "needs": [
+    {
+     "msg": "use destructuring",
+     "re": "const\\s*[\\[{]"
+    }
+   ]
+  },
+  "spread-rest": {
+   "steps": [
+    "Join <code>[1, 2]</code> and <code>[3, 4]</code> with the spread operator <code>...</code> and print the result",
+    "Write <code>sum(...nums)</code> using rest parameters and print <code>sum(1, 2, 3)</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log([...[1, 2], ...[3, 4]]);\nfunction sum(...nums) {\n  return nums.reduce((a, b) => a + b, 0);\n}\nconsole.log(sum(1, 2, 3));",
+   "needs": [
+    {
+     "msg": "use ...",
+     "re": "\\.\\.\\."
+    }
+   ]
+  },
+  "optional-chaining": {
+   "steps": [
+    "With <code>const u = { profile: null }</code> print <code>u.profile?.city</code>",
+    "Print <code>u.profile?.city ?? &quot;unknown&quot;</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const u = { profile: null };\nconsole.log(u.profile?.city);\nconsole.log(u.profile?.city ?? \"unknown\");",
+   "needs": [
+    {
+     "msg": "use ?.",
+     "re": "\\?\\."
+    }
+   ]
+  },
+  "objects": {
+   "steps": [
+    "Create an object <code>car</code> with <code>brand: &quot;Tata&quot;</code> and <code>year: 2020</code>",
+    "Print <code>car.brand</code> and <code>car[&quot;year&quot;]</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const car = { brand: \"Tata\", year: 2020 };\nconsole.log(car.brand);\nconsole.log(car[\"year\"]);"
+  },
+  "object-methods": {
+   "steps": [
+    "Print <code>Object.keys</code> and <code>Object.values</code> of <code>{ a: 1, b: 2 }</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const o = { a: 1, b: 2 };\nconsole.log(Object.keys(o));\nconsole.log(Object.values(o));",
+   "needs": [
+    {
+     "msg": "use Object.keys",
+     "re": "Object\\.keys"
+    },
+    {
+     "msg": "use Object.values",
+     "re": "Object\\.values"
+    }
+   ]
+  },
+  "object-constructors": {
+   "steps": [
+    "Write a constructor function <code>Person(name)</code> that sets <code>this.name</code>",
+    "Create <code>new Person(&quot;Meera&quot;)</code> and print its name"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "function Person(name) {\n  this.name = name;\n}\nconst p = new Person(\"Meera\");\nconsole.log(p.name);",
+   "needs": [
+    {
+     "msg": "use new",
+     "re": "new\\s+Person"
+    }
+   ]
+  },
+  "prototypes": {
+   "steps": [
+    "Add a method <code>hello</code> to <code>Person.prototype</code> that prints <code>Hello, </code> plus the name",
+    "Call it on an instance"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "function Person(name) {\n  this.name = name;\n}\nPerson.prototype.hello = function () {\n  console.log(\"Hello, \" + this.name);\n};\nnew Person(\"Dev\").hello();",
+   "needs": [
+    {
+     "msg": "use prototype",
+     "re": "\\.prototype"
+    }
+   ]
+  },
+  "getters-setters": {
+   "steps": [
+    "Create an object with <code>first</code>, <code>last</code> and a getter <code>full</code> that returns them joined by a space",
+    "Print the getter"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const p = {\n  first: \"Asha\",\n  last: \"Rao\",\n  get full() {\n    return this.first + \" \" + this.last;\n  }\n};\nconsole.log(p.full);",
+   "needs": [
+    {
+     "msg": "use a getter",
+     "re": "\\bget\\s+\\w+\\s*\\("
+    }
+   ]
+  },
+  "classes": {
+   "steps": [
+    "Write a class <code>Dog</code> with a constructor taking <code>name</code> and a method <code>speak</code> that prints <code>Rex says woof</code>",
+    "Create <code>new Dog(&quot;Rex&quot;)</code> and call <code>speak</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "class Dog {\n  constructor(name) {\n    this.name = name;\n  }\n  speak() {\n    console.log(this.name + \" says woof\");\n  }\n}\nnew Dog(\"Rex\").speak();",
+   "needs": [
+    {
+     "msg": "use class",
+     "re": "\\bclass\\b"
+    }
+   ]
+  },
+  "json": {
+   "steps": [
+    "Turn <code>{ id: 1, tags: [&quot;a&quot;, &quot;b&quot;] }</code> into text with <code>JSON.stringify</code> and print it",
+    "Parse <code>&quot;[1,2,3]&quot;</code> with <code>JSON.parse</code> and print its length"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(JSON.stringify({ id: 1, tags: [\"a\", \"b\"] }));\nconsole.log(JSON.parse(\"[1,2,3]\").length);",
+   "needs": [
+    {
+     "msg": "use stringify",
+     "re": "JSON\\.stringify"
+    },
+    {
+     "msg": "use parse",
+     "re": "JSON\\.parse"
+    }
+   ]
+  },
+  "symbols": {
+   "steps": [
+    "Make two symbols <code>Symbol(&quot;id&quot;)</code> and print whether they are equal"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "const a = Symbol(\"id\");\nconst b = Symbol(\"id\");\nconsole.log(a === b);",
+   "needs": [
+    {
+     "msg": "use Symbol",
+     "re": "Symbol\\("
+    }
+   ]
+  },
+  "iterators": {
+   "steps": [
+    "Loop over <code>[&quot;x&quot;, &quot;y&quot;, &quot;z&quot;]</code> with <code>for...of</code> and print each item"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "for (const item of [\"x\", \"y\", \"z\"]) {\n  console.log(item);\n}",
+   "needs": [
+    {
+     "msg": "use for...of",
+     "re": "for\\s*\\(\\s*(const|let|var)\\s+\\w+\\s+of"
+    }
+   ]
+  },
+  "generators": {
+   "steps": [
+    "Write a generator <code>function* count()</code> that yields <code>1</code>, <code>2</code>, <code>3</code>",
+    "Print every value with a loop"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "function* count() {\n  yield 1;\n  yield 2;\n  yield 3;\n}\nfor (const n of count()) console.log(n);",
+   "needs": [
+    {
+     "msg": "use function* and yield",
+     "re": "function\\s*\\*[\\s\\S]*yield"
+    }
+   ]
+  },
+  "timing": {
+   "steps": [
+    "Print <code>start</code>, then use <code>setTimeout</code> to print <code>later</code> after <code>50</code> ms, then print <code>end</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "console.log(\"start\");\nsetTimeout(() => console.log(\"later\"), 50);\nconsole.log(\"end\");",
+   "needs": [
+    {
+     "msg": "use setTimeout",
+     "re": "setTimeout"
+    }
+   ]
+  },
+  "promises": {
+   "steps": [
+    "Create <code>Promise.resolve(5)</code> and use <code>.then</code> to print the value plus <code>1</code>"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "Promise.resolve(5).then((v) => console.log(v + 1));",
+   "needs": [
+    {
+     "msg": "use then",
+     "re": "\\.then\\("
+    }
+   ]
+  },
+  "async-await": {
+   "steps": [
+    "Write an <code>async</code> function that <code>await</code>s <code>Promise.resolve(&quot;ok&quot;)</code> and prints the result",
+    "Call it"
+   ],
+   "starter": "// Write your code here\n",
+   "solution": "async function run() {\n  const v = await Promise.resolve(\"ok\");\n  console.log(v);\n}\nrun();",
+   "needs": [
+    {
+     "msg": "use async",
+     "re": "\\basync\\b"
+    },
+    {
+     "msg": "use await",
+     "re": "\\bawait\\b"
+    }
+   ]
+  }
+ }
+}
